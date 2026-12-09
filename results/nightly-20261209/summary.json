@@ -1,0 +1,84 @@
+{
+ "id": "nightly-20261209",
+ "targets": [
+  {
+   "target": "intake",
+   "url": "https://automate-and-improve.github.io/?notrack",
+   "platforms": [
+    {
+     "platform": "windows-edge",
+     "label": "Windows Edge",
+     "ok": 13,
+     "total": 13,
+     "failed": [],
+     "screenshots": [
+      "1-welcome.png",
+      "2-path.png",
+      "3-problem.png"
+     ],
+     "notes": []
+    },
+    {
+     "platform": "windows-chrome",
+     "label": "Windows Chrome",
+     "ok": 13,
+     "total": 13,
+     "failed": [],
+     "screenshots": [
+      "1-welcome.png",
+      "2-path.png",
+      "3-problem.png"
+     ],
+     "notes": []
+    },
+    {
+     "platform": "windows-firefox",
+     "label": "Windows Firefox",
+     "ok": 13,
+     "total": 13,
+     "failed": [],
+     "screenshots": [
+      "1-welcome.png",
+      "2-path.png",
+      "3-problem.png"
+     ],
+     "notes": []
+    },
+    {
+     "platform": "windows-chrome-phone",
+     "label": "Windows Chrome, phone size",
+     "ok": 13,
+     "total": 13,
+     "failed": [],
+     "screenshots": [
+      "1-welcome.png",
+      "2-path.png",
+      "3-problem.png"
+     ],
+     "notes": []
+    },
+    {
+     "platform": "android",
+     "label": "Android emulator (Chrome)",
+     "ok": 13,
+     "total": 13,
+     "failed": [],
+     "screenshots": [
+      "1-welcome.png",
+      "2-path.png",
+      "3-problem.png"
+     ],
+     "notes": [
+      "tapped Chrome pop-up: No thanks"
+     ]
+    }
+   ],
+   "missing": [
+    "mac-safari",
+    "mac-webkit-iphone",
+    "ios-sim"
+   ]
+  }
+ ],
+ "failed": 3
+}
