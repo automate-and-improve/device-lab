@@ -1,0 +1,22 @@
+{
+ "platform": "ios-sim",
+ "url": "https://automate-and-improve.github.io/?notrack",
+ "checks": "intake",
+ "started": "2026-12-11T21:13:50.684Z",
+ "label": "iPhone simulator (Mobile Safari) - iPhone 16 iOS-26-2",
+ "results": [
+  {
+   "step": "start",
+   "name": "platform started and page opened",
+   "ok": false,
+   "detail": "Command failed: xcrun simctl openurl A69C04C1-0818-4121-A3FF-2C65BC099412 \"https://automate-and-improve.github.io/?notrack\"\nAn error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):\nSimulator device failed to open https://automate-and-improve.github.io/?notrack.\nOperation"
+  }
+ ],
+ "screenshots": [
+  "failed.png"
+ ],
+ "notes": [
+  "Apple's driver could not steer the simulator (session not created: Could not create a session: The session timed out while connecting to a Safari instance. The following asynchronous operation timed out: Fi): screenshot only"
+ ],
+ "finished": "2026-12-11T21:23:41.942Z"
+}
