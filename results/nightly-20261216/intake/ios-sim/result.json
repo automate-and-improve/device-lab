@@ -2,15 +2,17 @@
  "platform": "ios-sim",
  "url": "https://automate-and-improve.github.io/?notrack",
  "checks": "intake",
- "started": "2026-12-16T00:38:26.427Z",
- "label": "iPhone simulator (Mobile Safari) - iPhone 16 iOS-26-2",
- "results": [],
- "screenshots": [
-  "1-welcome.png"
+ "started": "2026-12-16T15:38:50.764Z",
+ "label": "ios-sim",
+ "results": [
+  {
+   "step": "start",
+   "name": "platform started and page opened",
+   "ok": false,
+   "detail": "spawnSync /bin/sh ETIMEDOUT"
+  }
  ],
- "notes": [
-  "screenshot only: Mobile Safari in the simulator can be looked at, not steered",
-  "Apple's driver could not steer the simulator (session not created: Could not create a session: The session timed out while connecting to a Safari instance. The following asynchronous operation timed out: Fi): screenshot only"
- ],
- "finished": "2026-12-16T00:51:50.169Z"
+ "screenshots": [],
+ "notes": [],
+ "finished": "2026-12-16T15:50:18.383Z"
 }

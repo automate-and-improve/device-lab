@@ -85,17 +85,19 @@
     },
     {
      "platform": "ios-sim",
-     "label": "iPhone simulator (Mobile Safari) - iPhone 16 iOS-26-2",
+     "label": "ios-sim",
      "ok": 0,
-     "total": 0,
-     "failed": [],
-     "screenshots": [
-      "1-welcome.png"
+     "total": 1,
+     "failed": [
+      {
+       "step": "start",
+       "name": "platform started and page opened",
+       "ok": false,
+       "detail": "spawnSync /bin/sh ETIMEDOUT"
+      }
      ],
-     "notes": [
-      "screenshot only: Mobile Safari in the simulator can be looked at, not steered",
-      "Apple's driver could not steer the simulator (session not created: Could not create a session: The session timed out while connecting to a Safari instance. The following asynchronous operation timed out: Fi): screenshot only"
-     ]
+     "screenshots": [],
+     "notes": []
     },
     {
      "platform": "android",
@@ -116,5 +118,5 @@
    "missing": []
   }
  ],
- "failed": 0
+ "failed": 1
 }
