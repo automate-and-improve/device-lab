@@ -1,0 +1,20 @@
+{
+ "platform": "android",
+ "url": "https://automate-and-improve.github.io/?notrack",
+ "checks": "intake",
+ "started": "2026-12-22T11:57:46.596Z",
+ "label": "Android emulator (Chrome)",
+ "results": [
+  {
+   "step": "start",
+   "name": "platform started and page opened",
+   "ok": false,
+   "detail": "Chrome page not found over DevTools (open pages: chrome-native://newtab/)"
+  }
+ ],
+ "screenshots": [
+  "failed.png"
+ ],
+ "notes": [],
+ "finished": "2026-12-22T11:58:59.039Z"
+}
